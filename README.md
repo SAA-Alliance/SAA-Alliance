@@ -17,30 +17,30 @@
 
 ---
 
-Institutional risk analytics fails hostile review when it cannot be reproduced. SAA builds the alternative: a deterministic, CPU-native computation core where the same input bytes produce the same sealed hash - on rerun, on another machine, months later. Withheld values print as `WITHHELD`, never as an invented metric. Every release passes governance gates before it ships.
+Scientific Analytics Alliance builds portfolio risk research software for digital assets and listed equities. Its live terminals are powered by ARIN22, SAA's deterministic risk engine. Published results state the calculation basis, data coverage and limits.
 
-## Products
+## Live risk terminals
 
-Seven product surfaces, one evidence discipline.
+| Terminal | What it measures | Access |
+|---|---|---|
+| [Digital Assets Analytics](https://saa-alliance.com/platform-digital-assets-analytics/) | Historical VaR and Expected Shortfall, portfolio concentration, stress scenarios and what-if comparisons for supported digital assets. | [Open terminal](https://digital-assets.saa-alliance.com/) |
+| [Equities Terminal](https://saa-alliance.com/platform-investment-dashboard/) | End-of-day risk for supported listed portfolios: historical VaR and Expected Shortfall, concentration, risk contribution and stress testing. | [Try Free Demo](https://equities.saa-alliance.com/equities-terminal/access.html#lang=en) |
 
-| Product | Function |
+Research software only. SAA does not provide investment advice, route or execute orders, or hold assets.
+
+## Roadmap and research
+
+| Project | Status |
 |---|---|
-| **Global Risk Intelligence** | Physical-to-financial risk translation, powered by ARIN22 |
-| **Risk Analyzer** | Portfolio VaR, CVaR, stress and replay hashes |
-| **Investment Analytics** | Equity and portfolio research verdicts |
-| **Digital Assets Analytics** | Crypto-domain scoring and audit trail |
-| **News Analytics** | Narrative signals feeding governed risk context |
-| **KOKON Forensic Governance** | Losses, doctrine gaps, approvals and evidence |
-| **KOKON Operational Loss Diagnostics** | Hidden-risk map, F-codes and synthetic evidence |
-| **ARIN Decision Council** | 22-agent governed narrative layer |
-
-**Solution areas:** model validation and challenger review · portfolio risk and tails · sovereign, physical and climate risk · credit and capital risk · company control and loss diagnostics · financial-crime and forensic governance · AI and agent governance (KYA).
+| [Global Risk](https://saa-alliance.com/platform-physical-financial-risk-platform/) | In preparation |
+| [KOKON](https://saa-alliance.com/kokon/) | Research preview |
+| [ARIN](https://saa-alliance.com/platform-arin/) | Demonstration |
 
 ## Architecture
 
 | Layer | Role | Boundary |
 |---|---|---|
-| **SAA Risk Analyzer** | Product platform: portfolio workflow, dashboard, analytics, PDF reports, controls, audit evidence | Owns the product workflow, not the math kernel |
+| **Portfolio analytics platform (Risk Analyzer)** | Portfolio calculations, analytics and evidence infrastructure | Technical platform, not a separately offered terminal |
 | **ARIN22** | Math kernel: embeddable deterministic risk-computation layer with EVT/POT and challenger checks | Embeddable kernel, not a full-stack platform. Kernel construction, thresholds and convergence detail remain in the protected dossier (NDA / patent track) |
 | **ARIN Council** | Governance layer: snapshot binding, verdict archive, evidence packs, claim boundaries | Governance layer, not a quantitative model |
 
@@ -48,7 +48,7 @@ Operating rule: agents build the product and assist inside it - agents never aut
 
 ## Measured evidence
 
-All rows are published on the [SAA data room](https://saa-alliance.com) with status and disclosure tags.
+All rows are published on the [ARIN22 Data Room](https://saa-alliance.com/arin22-demo/) with status and disclosure tags.
 
 | Metric | Value |
 |---|---|
@@ -71,7 +71,7 @@ Independent replay: `sha256sum -c 04_SHA256SUMS` - the public fixture hash and r
 - [external-core-evidence](https://github.com/SAA-Alliance/external-core-evidence) - SAA external-core evidence packages and replay receipts.
 - [drcet-open-benchmark](https://github.com/SAA-Alliance/drcet-open-benchmark) - open DRCET benchmark evidence.
 - SSRN methods: [Low-latency stress testing (6749503)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6749503) · [DRCET tail-equivalence (6893318)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6893318) · [author page](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=7753421).
-- [Data room](https://saa-alliance.com) - read-only replay surface: sealed runs, hashes, lineage, claim-status matrix, honest limitations.
+- [ARIN22 Data Room](https://saa-alliance.com/arin22-demo/) - read-only replay surface: sealed runs, hashes, lineage, claim-status matrix, honest limitations.
 
 ## Claim boundaries
 
@@ -85,19 +85,6 @@ Published limits, stated in the artifacts themselves:
 
 Solo founder operating a governed agent fleet over the deterministic core.
 
-## Selected repositories
-
-| Repository | Description |
-|---|---|
-| [ARIN-Platform](https://github.com/SAA-Alliance/ARIN-Platform-Autonomous-Research-Intelligence) | Multi-agent risk intelligence: coordinated agents over the deterministic kernel, signed and archived verdicts, cascade analysis over graph topologies |
-| [Global-Risk-Intelligence-Platform](https://github.com/SAA-Alliance/Global-Risk-Intelligence-Platform) | Sovereign, market and contagion scenario translation with evidence gates and audit-grade reporting |
-| [SAA-Risk-Analyzer](https://github.com/SAA-Alliance/SAA-Risk-Analyzer-Portfolio-Risk-Analytics) | Portfolio VaR/CVaR (historical, parametric, Monte Carlo), stress catalog, pre-trade risk gate with hash-chained audit ledger |
-| [News-Analytics-AI](https://github.com/SAA-Alliance/News-Analytics-AI-) | Financial news intelligence: ingestion, AI analysis, automated digests - narrative context, never a source of numbers |
-| [Analytics-Portal](https://github.com/SAA-Alliance/Analytics-Portal-Digital-Asset-Research-Comparative-Analytics-Platform) | Digital-asset research and comparative analytics |
-| [Investment-Dashboard](https://github.com/SAA-Alliance/Investment-Dashboard-Institutional-Grade-Equity-Analytics-Platform) | Equity research and portfolio analytics workbench |
-
-KOKON report composers and the ARIN22 kernel are private; their evidence surfaces are public via the data room.
-
 ## Technology
 
 Python · Go · TypeScript / React / Next.js · Swift · Dart · FastAPI · PostgreSQL · Redis · Docker · Kubernetes · Nginx · CUDA / CuPy / JAX · NVIDIA NIM / TensorRT
@@ -109,3 +96,4 @@ Production compute is CPU-native; GPU lanes exist as benchmark evidence.
 **Oleksii Slieptsov** · [o.slieptsov@saa-alliance.com](mailto:o.slieptsov@saa-alliance.com) · [saa-alliance.com](https://saa-alliance.com) · [SSRN author page](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=7753421)
 
 <p align="center"><code>math first. agents second. governor always. audit forever.</code></p>
+
